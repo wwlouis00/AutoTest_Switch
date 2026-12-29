@@ -22,7 +22,7 @@ from multiprocessing import Process
 from signal import signal
 from signal import SIGTERM
 
-http_password = "Asus#1234"
+http_password = os.environ.get("HTTP_PASSWORD", "")
 dut_url = f"http://{os.environ.get('DUT_IP', '')}/"
 adv_8021q_url = dut_url + "iss/specific/Cf8021q.html?Gambit=mkfjffjfefjjfciffcobfjjjjfefggififjg"
 
