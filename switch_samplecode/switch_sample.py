@@ -23,7 +23,7 @@ from signal import signal
 from signal import SIGTERM
 
 http_password = "Asus#1234"
-dut_url = "http://192.168.1.11/"
+dut_url = f"http://{os.environ.get('DUT_IP', '')}/"
 adv_8021q_url = dut_url + "iss/specific/Cf8021q.html?Gambit=mkfjffjfefjjfciffcobfjjjjfefggififjg"
 
 index_url = dut_url+"index.asp"

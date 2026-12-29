@@ -1,3 +1,4 @@
+import os
 import sys
 import logging
 import time
@@ -18,9 +19,9 @@ from selenium.common.exceptions import TimeoutException, NoSuchElementException
 
 # --- 設定區域 ---
 CONFIG = {
-    "switch_url": "http://192.168.1.11/",
+    "switch_url": f"http://{os.environ.get('DUT_IP', '')}/",
     "switch_password": "Asus#1234",
-    "dut_url": "http://192.168.50.1/",
+    "dut_url": f"http://{os.environ.get('DUT_IP', '')}/",
     "http_username": "admin",
     "http_password": "admin",
     "timeout": 15
